@@ -1902,7 +1902,7 @@
 		)
 		(uuid 25199929-dafb-4e1a-99d6-fcabae49da97)
 	)
-	(text "Rev2 (BOM_rev1.md), typical levels @10.4 GHz, from rf_cascade.py:\nLMX +4dBm, 7dB pad, I/Q 150mV peak per rail (-0.5dBm I+Q)\nTX: mixer out -8.5dBm, after SW -9.5, after BPF -12.0, PA out +6.0, SMA +5.5dBm\nRX: cascaded NF 5.6dB, gain to I/Q 9dB, sensitivity -90.6dBm @3Msym/s, SNR 13dB\n(?) = guess / not confirmed from datasheet"
+	(text "Rev2 (BOM_rev1.md), typical levels @10.4 GHz, from rf_cascade.py:\nLMX -1.5dBm (no pad), LO at mixer +11.2dBm, I/Q 150mV peak per rail (-0.5dBm I+Q)\nTX: mixer out -8.5dBm, after SW -9.5, after BPF -12.0, PA out +1.4, SMA +0.9dBm\nRX: cascaded NF 5.6dB, gain to I/Q 9dB, sensitivity -90.6dBm @3Msym/s, SNR 13dB\n(?) = guess / not confirmed from datasheet"
 		(exclude_from_sim no)
 		(at 30.48 165.1 0)
 		(effects
@@ -1935,7 +1935,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 90.17) (xy 50.8 90.17)
+			(xy 46.99 90.17) (xy 76.2 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2062,16 +2062,6 @@
 			(type default)
 		)
 		(uuid "9df9f6ef-3101-4e3e-9369-c55e287122b6")
-	)
-	(wire
-		(pts
-			(xy 71.12 90.17) (xy 76.2 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1aa7f9c-90d6-4b07-b831-273e76ab82fc")
 	)
 	(wire
 		(pts
@@ -2588,7 +2578,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "HMC451LP3E"
+		(property "Value" "AVA-183A+"
 			(at 242.57 76.2 0)
 			(effects
 				(font
@@ -2614,7 +2604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "G=18dB, NF=7dB"
+		(property "Description" "G=13.4dB, NF=4.5dB"
 			(at 239.522 88.392 0)
 			(effects
 				(font
@@ -2622,7 +2612,7 @@
 				)
 			)
 		)
-		(property "Field5" "P1dB=16.5dBm min"
+		(property "Field5" "P1dB=+19dBm typ"
 			(at 245.618 90.424 0)
 			(effects
 				(font
@@ -2630,7 +2620,7 @@
 				)
 			)
 		)
-		(property "Field6" "Pout≈+6dBm avg"
+		(property "Field6" "Pout≈+1.4dBm avg"
 			(at 247.65 92.71 0)
 			(effects
 				(font
@@ -2765,7 +2755,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "set ≈+4dBm in SW (?)"
+		(property "Description" "set ≈-1.5dBm in SW (OUTA_PWR), no pad"
 			(at 38.1 101.6 0)
 			(effects
 				(font
@@ -2773,7 +2763,7 @@
 				)
 			)
 		)
-		(property "Field5" "Pout=5dBm@8G, 2.5dBm@12G"
+		(property "Field5" "Pmax≈+3.2dBm@10.5G (50Ω pull-up)"
 			(at 38.1 99.06 0)
 			(effects
 				(font
@@ -2788,93 +2778,6 @@
 			(project "preliminary block diagram"
 				(path "/0b61a76d-2d09-44e4-b8e3-89709cafea27/32a8c150-5b91-45e6-a88c-e22f86ba438b"
 					(reference "U29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RF:PAT1220-C-0DB")
-		(at 60.96 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "974eeebd-d667-4661-bd2b-aef4e674ffe2")
-		(property "Reference" "U34"
-			(at 60.96 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "Optional pad (DNP)"
-			(at 60.96 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://cz.mouser.com/en/ProductDetail/Vishay-Barry-Industries/AT0904AS-1000JN-91TR?qs=ulEaXIWI0c9CMXIQQzzR1g%3D%3D"
-			(at 54.61 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Pout≈-3.2dBm"
-			(at 66.04 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 60.96 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field6" "L=0 / 7dB (?)"
-			(at 66.04 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "e3e45d13-7247-4372-8f5e-8fcb2f37ca3d")
-		)
-		(pin "1"
-			(uuid "f0305569-62c4-416d-adca-937b9e2ba4c8")
-		)
-		(pin "2"
-			(uuid "5eb266a0-8636-4f50-ad75-c7f7ceb87c51")
-		)
-		(instances
-			(project "preliminary block diagram"
-				(path "/0b61a76d-2d09-44e4-b8e3-89709cafea27/32a8c150-5b91-45e6-a88c-e22f86ba438b"
-					(reference "U34")
 					(unit 1)
 				)
 			)
@@ -2898,7 +2801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "HMC441LP3E"
+		(property "Value" "AVA-183A+"
 			(at 85.09 83.82 0)
 			(effects
 				(font
@@ -2924,7 +2827,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "G=14dB, NF=4.75dB"
+		(property "Description" "G=13.4dB, NF=4.5dB"
 			(at 82.042 96.012 0)
 			(effects
 				(font
@@ -2932,15 +2835,15 @@
 				)
 			)
 		)
-		(property "Field5" "P1dB=17dBm"
-			(at 88.138 98.044 0)
+		(property "Field5" "P1dB=+19dBm"
+			(at 86.36 98.044 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Field6" "Pout≈+10.8dBm"
+		(property "Field6" "Pout≈+11.7dBm"
 			(at 90.17 100.33 0)
 			(effects
 				(font
@@ -3375,7 +3278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LO ≥ +10 dBm (here ≈+10.3)"
+		(property "Description" "LO ≥ +10 dBm (here ≈+11.2)"
 			(at 112.268 98.298 0)
 			(effects
 				(font
