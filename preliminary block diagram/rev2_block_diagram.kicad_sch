@@ -499,271 +499,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF:PAT1220-C-0DB"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -6.35 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PAT1220-C-0DB"
-				(at 5.08 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "RF_Converter:RF_Attenuator_Susumu_PAT1220"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.susumu.co.jp/common/pdf/n_catalog_partition16_en.pdf"
-				(at -6.35 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "10GHz RF Attenuator, 50ohm Matched Impedance, 0dB Attenuation, PAT1220"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "RF attenuator"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "RF*Attenuator*Susumu*PAT1220*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PAT1220-C-0DB_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.937 1.27) (xy -3.937 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.937 -3.048) (xy 3.937 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 2.54) (xy -7.62 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08) (xy 0 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.937 1.27) (xy 3.937 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PAT1220-C-0DB_1_1"
-				(rectangle
-					(start -4.572 -1.778)
-					(end -3.302 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.937 -3.048) (xy -3.937 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.524 3.175)
-					(end 1.524 1.905)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.302 -1.778)
-					(end 4.572 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.937 -3.048) (xy 3.937 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 1.524 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RF_Filter:BFCN-152W-75"
 			(pin_numbers
 				(hide yes)
@@ -2515,7 +2250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206-7"
+		(property "Footprint" ""
 			(at 220.98 69.85 0)
 			(effects
 				(font
@@ -2524,7 +2259,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/BFCN-1445+.pdf"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/BFCN-1052+.pdf"
 			(at 220.98 80.01 0)
 			(effects
 				(font
@@ -2533,7 +2268,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "950-1970MHz 75 Ohm Passive Band Pass Filter, FV1206-7"
+		(property "Description" "9700-11950 MHz 50 Ohm LTCC Band Pass Filter, 3.2x1.6 mm (Mini-Circuits BFCN-1052+)"
 			(at 220.98 82.55 0)
 			(effects
 				(font
@@ -2893,7 +2628,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206"
+		(property "Footprint" ""
 			(at 140.97 128.27 0)
 			(effects
 				(font
@@ -2902,7 +2637,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-5000+.pdf"
+		(property "Datasheet" "~"
 			(at 153.67 128.27 0)
 			(effects
 				(font
@@ -2911,7 +2646,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "5000MHz 50 Ohm Passive Low Pass Filter, FV1206"
+		(property "Description" "~3 MHz baseband low-pass filter (I/Q), LC or active, to be designed"
 			(at 153.67 128.27 0)
 			(effects
 				(font
@@ -2968,7 +2703,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206"
+		(property "Footprint" ""
 			(at 125.73 128.27 0)
 			(effects
 				(font
@@ -2977,7 +2712,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-5000+.pdf"
+		(property "Datasheet" "~"
 			(at 138.43 128.27 0)
 			(effects
 				(font
@@ -2986,7 +2721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "5000MHz 50 Ohm Passive Low Pass Filter, FV1206"
+		(property "Description" "~3 MHz baseband low-pass filter (I/Q), LC or active, to be designed"
 			(at 138.43 128.27 0)
 			(effects
 				(font
@@ -3188,7 +2923,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206-7"
+		(property "Footprint" ""
 			(at 243.84 92.71 0)
 			(effects
 				(font
@@ -3197,7 +2932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/BFCN-1445+.pdf"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/BFCN-1052+.pdf"
 			(at 243.84 102.87 0)
 			(effects
 				(font
@@ -3206,7 +2941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "950-1970MHz 75 Ohm Passive Band Pass Filter, FV1206-7"
+		(property "Description" "9700-11950 MHz 50 Ohm LTCC Band Pass Filter, 3.2x1.6 mm (Mini-Circuits BFCN-1052+)"
 			(at 243.84 105.41 0)
 			(effects
 				(font
