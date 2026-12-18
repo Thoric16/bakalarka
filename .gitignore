@@ -1,0 +1,11 @@
+# KiCad temporary / autosave / lock files
+_autosave-*
+~*.lck
+*.lck
+\#auto_saved_files\#
+fp-info-cache
+*-backups/
+
+# Python
+__pycache__/
+*.pyc
